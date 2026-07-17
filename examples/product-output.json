@@ -1,0 +1,5 @@
+[
+  {"id":"PRD-001","name":"Aurora Desk Lamp","category":"Home","price":39.95,"currency":"USD","stock":42,"description":"A fictional adjustable desk lamp for testing."},
+  {"id":"PRD-002","name":"Nimbus Travel Bottle","category":"Travel","price":24.5,"currency":"USD","stock":80,"description":"A fictional insulated bottle for sample catalogs."},
+  {"id":"PRD-003","name":"Cedar Notebook","category":"Stationery","price":12.75,"currency":"USD","stock":125,"description":"A fictional recycled-paper notebook for testing."}
+]

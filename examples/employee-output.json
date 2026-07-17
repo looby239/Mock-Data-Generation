@@ -1,0 +1,5 @@
+[
+  {"id":"EMP-001","name":"Haruto Sato","email":"haruto.sato@example.com","phone":"+00-555-2000","jobTitle":"Software Engineer","department":"Engineering","salary":6200000,"country":"Japan"},
+  {"id":"EMP-002","name":"Yui Tanaka","email":"yui.tanaka@example.com","phone":"+00-555-2001","jobTitle":"QA Analyst","department":"Quality Assurance","salary":5400000,"country":"Japan"},
+  {"id":"EMP-003","name":"Ren Kobayashi","email":"ren.kobayashi@example.com","phone":"+00-555-2002","jobTitle":"Product Designer","department":"Design","salary":5800000,"country":"Japan"}
+]

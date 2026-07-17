@@ -1,0 +1,1 @@
+export default function LoadingState() { return <section className="panel loading-state"><span className="big-spinner" /><h2>Đang sinh dữ liệu...</h2><p>GPT-5 Nano đang chuẩn bị các bản ghi hư cấu đúng schema.</p><div className="skeleton" /><div className="skeleton short" /><div className="skeleton" /></section>; }

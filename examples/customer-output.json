@@ -1,0 +1,5 @@
+[
+  {"id":"CUS-001","name":"Minh Anh","email":"minh.anh@example.com","phone":"+00-555-1000","city":"Hồ Chí Minh","country":"Vietnam"},
+  {"id":"CUS-002","name":"Gia Hân","email":"gia.han@example.com","phone":"+00-555-1001","city":"Hà Nội","country":"Vietnam"},
+  {"id":"CUS-003","name":"Quang Huy","email":"quang.huy@example.com","phone":"+00-555-1002","city":"Đà Nẵng","country":"Vietnam"}
+]
